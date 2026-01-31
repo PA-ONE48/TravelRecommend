@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TravelRecommend</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about_us.html">About Us</a></li>
+            <li><a href="contact_us.html">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>Explore the World</h1>
+        <p>Discover your next dream destination. Whether you crave the calming waves of a beach, the spiritual serenity of a temple, or the vibrant culture of a new country, we have the perfect recommendation for you.</p>
+        
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="Enter beach, temple, or country...">
+            <button onclick="searchDestinations()">Search</button>
+            <button id="btn-clear" onclick="clearSearch()">Clear</button>
+        </div>
+    </div>
+
+    <div id="result-container">
+        <!-- Results will appear here -->
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Travel Recommendation. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="travel_recommendation.js"></script>
+</body>
+</html>
